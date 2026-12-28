@@ -1,0 +1,23 @@
+# Verilator build output
+obj_dir/
+
+# Compiled simulation binaries
+*_sim
+*.vvp
+*.out
+
+# Waveform dumps
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+*.ghw
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
